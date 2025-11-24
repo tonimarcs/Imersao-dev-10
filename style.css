@@ -73,15 +73,15 @@ div input:focus {
     font-size: 1rem; /* Tamanho da fonte */
     white-space: nowrap; /* Impede a quebra de linha do texto */
     transition: background-color 0.2s ease, color 0.2s ease; /* Transição suave para cor de fundo e cor do texto */
-    background-color: var(--bg-color); /* Cor de fundo */
-    color: var(--secondary-color); /* Cor do texto */
-    border: 1px solid var(--bg-color); /* Adiciona uma borda */
+    background-color: var(--secondary-color); /* Cor de fundo alterada para se destacar */
+    color: var(--primary-color); /* Cor do texto alterada para contraste */
+    border: 1px solid var(--secondary-color); /* Borda da mesma cor do novo fundo */
 }
 
 #botao-busca:hover {
-    background-color: var(--primary-color); /* Muda a cor de fundo ao passar o mouse */
-    color: var(--bg-color); /* Muda a cor do texto ao passar o mouse */
-    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra de caixa */
+    background-color: var(--tertiary-color); /* Efeito hover com um cinza mais escuro */
+    color: var(--primary-color); /* Mantém a cor do texto */
+    box-shadow: none; /* Remove a sombra para um look mais limpo */
 }
 
 #botao-busca:active {
