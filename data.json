@@ -1,0 +1,107 @@
+[
+    {
+        "nome": "aspirina",
+        "utilizacao": "Utilizada para o alívio de dores de cabeça, dor de dente, dor de garganta, dores musculares, e para reduzir a febre. Em baixas doses, é usada para prevenir a formação de coágulos sanguíneos, reduzindo o risco de ataque cardíaco e AVC.",
+        "mecanismo_acao": "Inibe irreversivelmente a enzima ciclo-oxigenase (COX), bloqueando a produção de prostaglandinas (associadas à dor e inflamação) e tromboxanos (associados à coagulação do sangue).",
+        "efeitos": "Os efeitos colaterais comuns incluem irritação no estômago, azia e náuseas. O uso prolongado pode aumentar o risco de sangramento gastrointestinal e úlceras. Não deve ser usada em crianças ou adolescentes com sintomas de gripe ou catapora devido ao risco da Síndrome de Reye.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Aspirina"
+    },
+    {
+        "nome": "paracetamol",
+        "utilizacao": "Utilizado para o alívio de dores leves a moderadas (dor de cabeça, dor de dente, dores musculares) e para reduzir a febre.",
+        "mecanismo_acao": "Atua predominantemente no sistema nervoso central, inibindo a produção de prostaglandinas. Possui efeito analgésico e antitérmico, com fraca ação anti-inflamatória.",
+        "efeitos": "Geralmente bem tolerado nas doses recomendadas. Doses excessivas podem causar danos graves ao fígado (hepatotoxicidade). Reações alérgicas são raras.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Paracetamol"
+    },
+    {
+        "nome": "ibuprofeno",
+        "utilizacao": "Indicado para o alívio de dores, febre e inflamação, como cólicas menstruais, dores musculares, dor de dente e artrite.",
+        "mecanismo_acao": "É um anti-inflamatório não esteroide (AINE) que inibe as enzimas COX-1 e COX-2, diminuindo a produção de prostaglandinas responsáveis pela dor e inflamação.",
+        "efeitos": "Pode causar irritação no estômago, náuseas e tontura. O uso contínuo pode aumentar o risco de problemas gastrointestinais (úlceras, sangramento) e cardiovasculares.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Ibuprofeno"
+    },
+    {
+        "nome": "dipirona",
+        "utilizacao": "Forte analgésico e antitérmico, usado para o tratamento de dores intensas e febre alta que não respondem a outros medicamentos.",
+        "mecanismo_acao": "Seu mecanismo de ação não é totalmente conhecido, mas envolve a inibição da síntese de prostaglandinas no sistema nervoso central e periférico.",
+        "efeitos": "Pode causar queda da pressão arterial (hipotensão). Em casos muito raros, pode provocar reações alérgicas graves e uma condição perigosa chamada agranulocitose (redução drástica de células de defesa).",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Dipirona"
+    },
+    {
+        "nome": "loratadina",
+        "utilizacao": "Alívio dos sintomas associados à rinite alérgica (coriza, espirros, coceira) e para o alívio de sinais e sintomas de urticária e outras alergias da pele.",
+        "mecanismo_acao": "É um anti-histamínico que bloqueia seletivamente os receptores H1 periféricos, impedindo a ação da histamina, uma substância que causa os sintomas alérgicos. Não costuma causar sonolência.",
+        "efeitos": "Geralmente bem tolerado. Os efeitos mais comuns, embora raros, são dor de cabeça, sonolência e fadiga.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Loratadina"
+    },
+    {
+        "nome": "omeprazol",
+        "utilizacao": "Tratamento de úlceras gástricas e duodenais, esofagite de refluxo, e para reduzir a acidez estomacal em geral.",
+        "mecanismo_acao": "Inibidor da bomba de prótons. Reduz a produção de ácido no estômago ao bloquear a enzima H+/K+-ATPase nas células da parede gástrica.",
+        "efeitos": "Os efeitos colaterais comuns incluem dor de cabeça, diarreia, dor abdominal e náuseas. O uso a longo prazo pode estar associado a um risco aumentado de fraturas e deficiência de vitamina B12.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Omeprazol"
+    },
+    {
+        "nome": "amoxicilina",
+        "utilizacao": "Antibiótico usado para tratar infecções bacterianas, como infecções de ouvido, nariz, garganta, trato respiratório, trato urinário e pele.",
+        "mecanismo_acao": "Inibe a formação da parede celular bacteriana, o que leva à morte da bactéria. É eficaz contra uma ampla gama de bactérias.",
+        "efeitos": "Efeitos comuns incluem náuseas, vômitos e diarreia. Pode causar reações alérgicas, que variam de erupções cutâneas a reações graves. Não tem efeito contra vírus.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Amoxicilina"
+    },
+    {
+        "nome": "diazepam",
+        "utilizacao": "Usado para tratar ansiedade, espasmos musculares, convulsões e sintomas de abstinência alcoólica. É um medicamento da classe dos benzodiazepínicos.",
+        "mecanismo_acao": "Aumenta os efeitos do neurotransmissor GABA no cérebro, que inibe a atividade neural, resultando em um efeito calmante, sedativo e relaxante muscular.",
+        "efeitos": "Os efeitos colaterais incluem sonolência, tontura, fadiga e coordenação prejudicada. Pode causar dependência física e psicológica com o uso prolongado e deve ser usado sob estrita supervisão médica.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Diazepam"
+    },
+    {
+        "nome": "sinvastatina",
+        "utilizacao": "Usada para reduzir os níveis de colesterol 'ruim' (LDL) e triglicerídeos no sangue, enquanto aumenta os níveis de colesterol 'bom' (HDL). Previne doenças cardiovasculares como infarto e AVC.",
+        "mecanismo_acao": "Inibe a enzima HMG-CoA redutase, que é fundamental para a produção de colesterol no fígado. Com menos colesterol sendo produzido, o fígado aumenta a captação de LDL do sangue.",
+        "efeitos": "Geralmente bem tolerada. Pode causar dor de cabeça, problemas gastrointestinais e dores musculares. Em casos raros, pode levar a problemas musculares graves (rabdomiólise).",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Sinvastatina"
+    },
+    {
+        "nome": "metformina",
+        "utilizacao": "Principal medicamento para o tratamento de diabetes tipo 2. Ajuda a controlar os níveis de açúcar no sangue, especialmente em pessoas com sobrepeso.",
+        "mecanismo_acao": "Reduz a produção de glicose pelo fígado, aumenta a sensibilidade do corpo à insulina e diminui a absorção de açúcar no intestino.",
+        "efeitos": "Os efeitos colaterais mais comuns são gastrointestinais, como diarreia, náuseas e dor abdominal, principalmente no início do tratamento.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Metformina"
+    },
+    {
+        "nome": "losartana",
+        "utilizacao": "Tratamento da hipertensão arterial (pressão alta) e da insuficiência cardíaca. Também é usada para proteger os rins em pacientes com diabetes tipo 2.",
+        "mecanismo_acao": "Bloqueia a ação da angiotensina II, uma substância no corpo que causa o estreitamento dos vasos sanguíneos. Isso resulta na dilatação dos vasos e na redução da pressão arterial.",
+        "efeitos": "Pode causar tontura, fadiga e queda da pressão. É importante monitorar os níveis de potássio no sangue durante o tratamento.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Losartana"
+    },
+    {
+        "nome": "salbutamol",
+        "utilizacao": "Broncodilatador de ação rápida usado para aliviar e prevenir o broncoespasmo (falta de ar) em pacientes com asma e outras doenças pulmonares.",
+        "mecanismo_acao": "Estimula os receptores beta-2 adrenérgicos nos pulmões, o que relaxa os músculos das vias aéreas, permitindo que elas se abram e facilitando a respiração.",
+        "efeitos": "Pode causar tremores, dor de cabeça e aumento da frequência cardíaca (taquicardia). Geralmente é administrado por inalação para minimizar os efeitos sistêmicos.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=Salbutamol"
+    },
+    {
+        "nome": "dextrometorfano",
+        "utilizacao": "Antitussígeno usado para o alívio temporário da tosse seca e irritativa, comum em resfriados e gripes. Não trata a causa da tosse.",
+        "mecanismo_acao": "Atua diretamente no centro da tosse no cérebro para suprimir o reflexo de tossir.",
+        "efeitos": "Pode causar sonolência, tontura e náuseas. Em doses muito altas, pode ter efeitos dissociativos e ser abusado.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=dextrometorfano"
+    },
+    {
+        "nome": "guaifenesina",
+        "utilizacao": "Expectorante que ajuda a soltar o catarro (muco) e a tornar as secreções brônquicas mais finas, facilitando a tosse produtiva para limpar as vias aéreas.",
+        "mecanismo_acao": "Aumenta o volume e reduz a viscosidade das secreções no trato respiratório, o que facilita sua remoção pela tosse (ação mucolítica).",
+        "efeitos": "Geralmente bem tolerada. Efeitos raros incluem náuseas, vômitos e dor de cabeça. É importante beber bastante água durante o uso.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=guaifenesina"
+    },
+    {
+        "nome": "fenilefrina",
+        "utilizacao": "Descongestionante nasal usado para aliviar o nariz entupido causado por resfriados, febre do feno ou outras alergias respiratórias.",
+        "mecanismo_acao": "Causa a constrição dos vasos sanguíneos na mucosa nasal, o que reduz o inchaço e a congestão, permitindo uma respiração mais fácil.",
+        "efeitos": "Pode causar nervosismo, tontura e insônia. Deve ser usado com cautela por pessoas com pressão alta ou problemas cardíacos.",
+        "bula": "https://consultas.anvisa.gov.br/#/bulario/q/?nomeProduto=fenilefrina"
+    }
+]
